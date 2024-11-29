@@ -1,0 +1,16 @@
+{
+  "name": "leJOS NXJ Dev Container",
+  "build": {
+    "context": "..",
+    "dockerfile": "../Dockerfile"
+  },
+  "mounts": ["type=bind,source=/dev/bus/usb,target=/dev/bus/usb"],
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "terminal.integrated.shell.*": "/bin/bash"
+      }
+    }
+  },
+  "postCreateCommand": "./build.sh"
+}
